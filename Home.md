@@ -2,7 +2,7 @@
 
 ### Test Releases
 
-1. go to: https://github.com/daeynasvistas/IPG-projeto/releases
+1. https://github.com/daeynasvistas/IPG-projeto/releases
 2. Download Source code (zip)
 3. Unzip to computer folder
 4. Open .sln with Visual Studio 2017
