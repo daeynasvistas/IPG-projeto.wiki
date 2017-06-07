@@ -8,3 +8,5 @@
 4. Open .sln with Visual Studio 2017
 5. In VS2017 open Tools-> Nuget Package Manager -> Package Manager Console
 6. PM> `Update-Database`
+
+Run
